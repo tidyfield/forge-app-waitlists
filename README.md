@@ -21,4 +21,4 @@ While a form's action still contains `KIT_FORM_ID_...`, the page is a preview: t
 
 ## Counting signups
 
-Use the subscriber count per tag in Kit (`i1-user-macros`, `i1-google-chat`, `i1-zoom-chat`). Record each reading in the ledger with `metric` and `exp evidence`, naming "Kit dashboard, tag <name>, <date>" as the source.
+Count confirmed subscribers per Kit form: User macros waitlist 10278206, Google Chat notifications waitlist 10278210, Zoom Team Chat notifications waitlist 10278212. Kit tags need a paid plan or a Rule, so they are not used. Record each reading in the ledger with `metric` and `exp evidence`, naming "Kit dashboard, form <ID>, <date>" as the source. Leave out the test addresses `tidyfield.apps+i1-*-test@gmail.com`.
