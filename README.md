@@ -16,7 +16,7 @@ While a form's action still contains `KIT_FORM_ID_...`, the page is a preview: t
 
 1. Replace `KIT_FORM_ID_USER_MACROS`, `KIT_FORM_ID_GOOGLE_CHAT` and `KIT_FORM_ID_ZOOM_CHAT` with the form IDs from the shared Kit account. The IDs are public, not secrets.
 2. Studio name (Tidyfield) and contact address are in place (approval 10, approved 2026-12-02).
-3. Push this folder to the approved public GitHub repo and turn on Pages (branch `main`, folder `/`).
+3. Push this folder to `https://github.com/tidyfield/forge-app-waitlists` (remote `origin`, branch `main`) once HQ says the repo exists, and turn on Pages (branch `main`, folder `/`). The pages will be at `https://tidyfield.github.io/forge-app-waitlists/`. Commit author: `Tidyfield <tidyfield.apps@gmail.com>`.
 4. Sign up once with a test address the user gives, confirm it, and unsubscribe, to check the whole path.
 
 ## Counting signups
