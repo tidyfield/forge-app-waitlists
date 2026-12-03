@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User macros for Confluence Cloud: waitlist</title>
+<meta name="description" content="A Forge app that brings Confluence Data Center user macros to Cloud and repairs the pages a migration left broken. Join the waitlist for the beta.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="../shared/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/site.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="studio">Carryover Apps</span>
+    <small>Forge apps for teams moving to Atlassian Cloud</small>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Your Confluence user macros, working again in Cloud.</h1>
+      <p class="lede">Confluence Cloud has no user macros. After a Data Center migration, pages that used them show <strong>“Error loading the extension!”</strong> or an unknown-macro box. I am building a Forge app that lets admins recreate those macros in Cloud and repair the pages that use them, in place.</p>
+
+      <form class="signup" action="https://app.kit.com/forms/KIT_FORM_ID_USER_MACROS/subscriptions" method="post" novalidate>
+        <label for="email">Get one email when the beta opens</label>
+        <div class="field">
+          <input id="email" name="email_address" type="email" autocomplete="email" inputmode="email" required placeholder="you@company.com" aria-describedby="fine">
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="status" role="status" aria-live="polite"></p>
+        <p class="fineprint" id="fine">Only your email address, used for this waitlist and nothing else. You will get one confirmation email first. After that I write only about this app: when the beta opens, and at most once a month until then. Every email has an unsubscribe link, or write to <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a> and I will remove you.</p>
+      </form>
+    </div>
+
+    <aside class="notice" aria-labelledby="dates">
+      <h2 id="dates">Data Center dates that set the pace</h2>
+      <ol>
+        <li class="passed"><time datetime="2026-03-30">2026-03-30</time><span>Atlassian stopped selling Data Center to new customers.</span></li>
+        <li><time datetime="2028-03-30">2028-03-30</time><span>Data Center sales end for existing customers.</span></li>
+        <li><time datetime="2029-03-28">2029-03-28</time><span>Data Center reaches end of life.</span></li>
+      </ol>
+      <p class="src">Source: <a href="https://www.atlassian.com/licensing/data-center-end-of-life">Atlassian, Data Center end of life</a>.</p>
+    </aside>
+  </section>
+
+  <section class="wrap plan" aria-labelledby="plan">
+    <h2 id="plan">What the beta will do</h2>
+    <dl>
+      <div><dt>Recreate each macro once</dt>
+        <dd>An admin defines the macro’s name, its parameters and a template for its output. Page authors then insert it from the macro browser like any other macro.</dd></div>
+      <div><dt>Repair migrated pages</dt>
+        <dd>A scan lists every page that still carries a broken Data Center user macro and which macro it is. You review the list, then convert those instances to the new macro with their parameters and body kept. Nothing changes until you confirm.</dd></div>
+      <div><dt>Bring your templates along</dt>
+        <dd>Paste a Data Center user macro template and the app carries over parameters, variable substitution and simple conditions. Anything it cannot translate is flagged, not silently dropped.</dd></div>
+      <div><dt>Built on Forge</dt>
+        <dd>Forge is Atlassian’s own app platform. Macro definitions are stored in your Confluence site, and the app is designed to send no page content anywhere else.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap about" aria-label="Who is building this">
+    <p>I am an independent developer building small Forge apps for teams that are moving to Atlassian Cloud. This is not an Atlassian product and is not affiliated with Atlassian.</p>
+    <p>The app does not exist yet. This list tells me whether enough admins want it. If they do, I build it, and you will hear from me when the beta opens.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Carryover Apps (working name). This page sets no cookies and loads no trackers. Signups are stored by Kit, the mailing-list service, only for this waitlist, and deleted when it closes.</p>
+    <p>Atlassian, Confluence and Jira are trademarks of Atlassian. They are used here only to describe compatibility.</p>
+  </div>
+</footer>
+<script src="../shared/join.js" defer></script>
+</body>
+</html>

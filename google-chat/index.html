@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jira notifications for Google Chat, rebuilt on Forge: waitlist</title>
+<meta name="description" content="A Forge app that posts the Jira updates you choose to Google Chat spaces. Join the waitlist for the beta.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="../shared/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/site.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="studio">Carryover Apps</span>
+    <small>Forge apps for teams moving to Atlassian Cloud</small>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Jira updates in Google Chat, on an app built for after January 2027.</h1>
+      <p class="lede">The most-installed Google Chat app for Jira Cloud, with about 10,900 installs, was last updated in <strong>November 2021</strong> and still runs on Atlassian Connect. Atlassian ends support for Connect on 31 January 2027. I am building a Forge replacement: choose the projects and events, filter with JQL, and post clear cards to any Chat space.</p>
+
+      <form class="signup" action="https://app.kit.com/forms/KIT_FORM_ID_GOOGLE_CHAT/subscriptions" method="post" novalidate>
+        <label for="email">Get one email when the beta opens</label>
+        <div class="field">
+          <input id="email" name="email_address" type="email" autocomplete="email" inputmode="email" required placeholder="you@company.com" aria-describedby="fine">
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="status" role="status" aria-live="polite"></p>
+        <p class="fineprint" id="fine">Only your email address, used for this waitlist and nothing else. You will get one confirmation email first. After that I write only about this app: when the beta opens, and at most once a month until then. Every email has an unsubscribe link, or write to <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a> and I will remove you.</p>
+      </form>
+    </div>
+
+    <aside class="notice" aria-labelledby="dates">
+      <h2 id="dates">Why this matters now</h2>
+      <ol>
+        <li class="passed"><time datetime="2021-11-11">2021-11-11</time><span>Last release of that Connect app (version 1.1.0-AC).</span></li>
+        <li class="passed"><time datetime="2025-09-17">2025-09-17</time><span>New Marketplace apps must be built on Forge.</span></li>
+        <li><time datetime="2027-01-31">2027-01-31</time><span>Connect end of support. After this, Atlassian ships only critical security fixes, and Connect apps may break as Jira changes.</span></li>
+      </ol>
+      <p class="src">Sources: <a href="https://www.atlassian.com/blog/development/getting-ready-for-connect-end-of-support">Atlassian, Connect end of support</a>; release dates from the Atlassian Marketplace listing.</p>
+    </aside>
+  </section>
+
+  <section class="wrap plan" aria-labelledby="plan">
+    <h2 id="plan">What the beta will do</h2>
+    <dl>
+      <div><dt>Rules per space</dt>
+        <dd>For each Google Chat space, pick the projects, the events (created, transitioned, commented, assigned, resolved) and an optional JQL filter.</dd></div>
+      <div><dt>Cards people read</dt>
+        <dd>Each message shows the issue key and summary, what changed, who changed it, and a link back to Jira. Bursts of edits are grouped so a busy issue does not flood the space.</dd></div>
+      <div><dt>Setup by pasting a URL</dt>
+        <dd>The app posts through Google Chat incoming webhooks, so connecting a space means pasting its webhook URL into Jira settings.</dd></div>
+      <div><dt>Built on Forge</dt>
+        <dd>Forge is Atlassian’s own app platform. The app sends issue details only to the Chat spaces you connect.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap about" aria-label="Who is building this">
+    <p>I am an independent developer building small Forge apps for teams on Atlassian Cloud. This is not an Atlassian or Google product and is not affiliated with either company.</p>
+    <p>The app does not exist yet. This list tells me whether enough admins want it. If they do, I build it, and you will hear from me when the beta opens.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Carryover Apps (working name). This page sets no cookies and loads no trackers. Signups are stored by Kit, the mailing-list service, only for this waitlist, and deleted when it closes.</p>
+    <p>Atlassian and Jira are trademarks of Atlassian. Google Chat is a trademark of Google LLC. They are used here only to describe compatibility.</p>
+  </div>
+</footer>
+<script src="../shared/join.js" defer></script>
+</body>
+</html>

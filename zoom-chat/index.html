@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jira and Confluence notifications for Zoom Team Chat, rebuilt on Forge: waitlist</title>
+<meta name="description" content="A Forge app that posts Jira and Confluence updates to Zoom Team Chat channels. Join the waitlist for the beta.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="../shared/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/site.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="studio">Carryover Apps</span>
+    <small>Forge apps for teams moving to Atlassian Cloud</small>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Jira and Confluence updates in Zoom Team Chat, rebuilt on Forge.</h1>
+      <p class="lede">Zoom’s own notification apps for Jira and Confluence Cloud were last updated in <strong>2019</strong> and still run on Atlassian Connect. Atlassian ends support for Connect on 31 January 2027. I am building a Forge replacement that posts the issue and page events you choose to the Team Chat channels you choose.</p>
+
+      <form class="signup" action="https://app.kit.com/forms/KIT_FORM_ID_ZOOM_CHAT/subscriptions" method="post" novalidate>
+        <label for="email">Get one email when the beta opens</label>
+        <div class="field">
+          <input id="email" name="email_address" type="email" autocomplete="email" inputmode="email" required placeholder="you@company.com" aria-describedby="fine">
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="status" role="status" aria-live="polite"></p>
+        <p class="fineprint" id="fine">Only your email address, used for this waitlist and nothing else. You will get one confirmation email first. After that I write only about this app: when the beta opens, and at most once a month until then. Every email has an unsubscribe link, or write to <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a> and I will remove you.</p>
+      </form>
+    </div>
+
+    <aside class="notice" aria-labelledby="dates">
+      <h2 id="dates">Why this matters now</h2>
+      <ol>
+        <li class="passed"><time datetime="2019-07-21">2019-07-21</time><span>Last release of the Jira app (version 1.0.1-AC). The Confluence app’s last release was <span style="white-space:nowrap">2019-06-19</span>.</span></li>
+        <li class="passed"><time datetime="2025-09-17">2025-09-17</time><span>New Marketplace apps must be built on Forge.</span></li>
+        <li><time datetime="2027-01-31">2027-01-31</time><span>Connect end of support. After this, Atlassian ships only critical security fixes, and Connect apps may break as Jira and Confluence change.</span></li>
+      </ol>
+      <p class="src">Sources: <a href="https://www.atlassian.com/blog/development/getting-ready-for-connect-end-of-support">Atlassian, Connect end of support</a>; release dates from the Atlassian Marketplace listing.</p>
+    </aside>
+  </section>
+
+  <section class="wrap plan" aria-labelledby="plan">
+    <h2 id="plan">What the beta will do</h2>
+    <dl>
+      <div><dt>Jira and Confluence in one app</dt>
+        <dd>Issue events (created, transitioned, commented, assigned) and page events (published, updated, commented) go to the channels you pick, each with its own filter.</dd></div>
+      <div><dt>JQL and space filters</dt>
+        <dd>Send only the issues that match a JQL query, or only pages from the spaces you name.</dd></div>
+      <div><dt>Messages people read</dt>
+        <dd>Each message says what changed, who changed it, and links back to the issue or page. Repeated edits are grouped.</dd></div>
+      <div><dt>Built on Forge</dt>
+        <dd>Forge is Atlassian’s own app platform. The app posts through Zoom’s incoming webhook and sends issue and page details only to the channels you connect.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap about" aria-label="Who is building this">
+    <p>I am an independent developer building small Forge apps for teams on Atlassian Cloud. This is not an Atlassian or Zoom product and is not affiliated with either company.</p>
+    <p>The app does not exist yet. This list tells me whether enough admins want it. If they do, I build it, and you will hear from me when the beta opens.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Carryover Apps (working name). This page sets no cookies and loads no trackers. Signups are stored by Kit, the mailing-list service, only for this waitlist, and deleted when it closes.</p>
+    <p>Atlassian, Confluence and Jira are trademarks of Atlassian. Zoom is a trademark of Zoom Communications, Inc. They are used here only to describe compatibility.</p>
+  </div>
+</footer>
+<script src="../shared/join.js" defer></script>
+</body>
+</html>
