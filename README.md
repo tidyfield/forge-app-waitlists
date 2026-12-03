@@ -15,7 +15,7 @@ While a form's action still contains `KIT_FORM_ID_...`, the page is a preview: t
 ## Before launch (approval 11)
 
 1. Replace `KIT_FORM_ID_USER_MACROS`, `KIT_FORM_ID_GOOGLE_CHAT` and `KIT_FORM_ID_ZOOM_CHAT` with the form IDs from the shared Kit account. The IDs are public, not secrets.
-2. Replace `CONTACT_EMAIL` and, if the user picks another, the studio name "Carryover Apps" (approval 10).
+2. Replace `CONTACT_EMAIL` (approval 10, contact part). The studio name is Tidyfield.
 3. Push this folder to the approved public GitHub repo and turn on Pages (branch `main`, folder `/`).
 4. Sign up once with a test address the user gives, confirm it, and unsubscribe, to check the whole path.
 
